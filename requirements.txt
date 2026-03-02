@@ -1,0 +1,9 @@
+joblib==1.4.2
+matplotlib==3.10.8
+numpy==1.24.4
+pandas==3.0.1
+scikit_learn==1.8.0
+scipy==1.17.1
+shap==0.46.0
+thop==0.1.1.post2209072238
+torch==2.3.1
